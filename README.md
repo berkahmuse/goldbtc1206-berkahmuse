@@ -1,6 +1,6 @@
 # Gold or Bitcoin: One Line, One Year Out
 
-![make.fun competition](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223.svg)
+[![make.fun competition](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223.svg)](https://make.fun/bounty/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
 ![rank](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/berkahmuse/goldbtc1206-berkahmuse/rank.svg)
 ![reward](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/berkahmuse/goldbtc1206-berkahmuse/reward.svg)
 
